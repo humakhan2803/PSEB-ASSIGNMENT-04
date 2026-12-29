@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.npz
+data/*.zip
+artifacts/*.pt
+artifacts/*.pth
+artifacts/*.ckpt

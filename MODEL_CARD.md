@@ -170,7 +170,7 @@ The current prediction CSV contains actual labels, predicted labels and correctn
 
 **Model input tensor:** Three RGB channels, 224 × 224 spatial dimensions, floating-point tensor.
 
-The reusable inference implementation is provided in `vision.py`.
+The reusable inference implementation is provided in `inference.py`.
 
 The inference pipeline restores the checkpoint and applies the matching evaluation preprocessing before generating predictions.
 

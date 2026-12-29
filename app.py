@@ -10,7 +10,7 @@ from time import perf_counter
 import streamlit as st
 from PIL import Image, UnidentifiedImageError
 
-from vision import load_vision_model, predict_image, validate_image_upload
+from inference import load_vision_model, predict_image, validate_image_upload
 
 
 PROJECT_DIR = Path(__file__).resolve().parent

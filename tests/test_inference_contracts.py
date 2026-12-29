@@ -1,4 +1,4 @@
-"""
+﻿"""
 Image inference contract tests.
 
 Run from the project root:
@@ -15,7 +15,7 @@ from PIL import Image
 PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_FOLDER))
 
-from vision import validate_image_upload
+from inference import validate_image_upload
 
 
 def test_image_validation_accepts_rgb_image():

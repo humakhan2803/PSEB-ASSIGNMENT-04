@@ -163,6 +163,7 @@ PSEB-ASSIGNMENT-04/
 |-- artifacts/                  # Generated locally; not committed
 |-- app.py
 |-- train.py
+|-- inference.py
 |-- vision.py
 |-- requirements.txt
 |-- MODEL_CARD.md
@@ -230,7 +231,7 @@ python -m pytest -q
 
 ## Reusable inference
 
-`vision.py` provides these reusable functions:
+`inference.py` provides these reusable functions:
 
 - `validate_image_upload(image)` checks whether an image is valid and within the allowed dimensions.
 - `load_vision_model()` restores the saved checkpoint and matching preprocessing.
